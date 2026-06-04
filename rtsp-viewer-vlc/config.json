@@ -1,7 +1,7 @@
 {
   "streams": [
-    { "name": "Cam 1", "url": "rtsp://210.99.70.120:1935/live/cctv001.stream", "hotkey": "F1" },
-    { "name": "Cam 2", "url": "rtsp://210.99.70.120:1935/live/cctv002.stream", "hotkey": "F2" },
+    { "name": "Camera 1", "url": "rtsp://admin:admin%40123@192.168.29.136:554/cam/realmonitor?channel=1&subtype=0", "hotkey": "F1" },
+    { "name": "Camera 2", "url": "rtsp://admin:admin%40123@192.168.29.137:554/cam/realmonitor?channel=1&subtype=0", "hotkey": "F2" },
     { "name": "Cam 3", "url": "rtsp://210.99.70.120:1935/live/cctv003.stream", "hotkey": "F3" },
     { "name": "Cam 4", "url": "rtsp://210.99.70.120:1935/live/cctv004.stream", "hotkey": "F4" },
     { "name": "Cam 5", "url": "rtsp://210.99.70.120:1935/live/cctv005.stream", "hotkey": "F5" },
