@@ -30,7 +30,7 @@ Name=Camera Viewer
 Comment=Open the home cameras
 Exec=bash "$APP_DIR/launch.sh"
 Path=$APP_DIR
-Icon=camera-video
+Icon=$APP_DIR/icon.png
 Terminal=false
 Categories=AudioVideo;Video;
 EOF
